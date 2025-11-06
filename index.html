@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{color: white;
+        font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        background-color:rebeccapurple; margin:0px; margin-bottom:1cm; position:fixed; width: 32cm;}
+        img{width:100px;
+            height:100px;}
+        table{border-collapse: collapse; text-align: center;}
+        div{display: flex;  justify-content: center; padding-top:1cm;}
+        body{margin-top: 0px;}
+    </style>
+</head>
+<body>
+    <h1>countries and its capitals</h1>
+    <div>
+    <table border="2px">
+        <thead>
+            <tr><td>S.no</td>
+                <td>FLAG</td>
+                <td>name of countries</td>
+                <td>AREA coverd</td>
+                <td>capital image</td>
+                <td>capital name</td>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAARMAAAC3CAMAAAAGjUrGAAAAD1BMVEX///8AOabVKx4AMqTTKxXmvQ9FAAAA9UlEQVR4nO3QsQGAMAzAsBT4/2b2eOwqnaAZAAAAAAAAAAAAAAAAAAAAAK69bHPYnJSTclJOykk5KSflpJyUk3JSTspJOSkn5aSclJNyUk7KSTkpJ+WknJSTclJOykk5KSflpJyUk3JSTspJOSkn5aSclJNyUk7KSTkpJ+WknJSTclJOykk5KSflpJyUk3JS87HNw+aknJSTclJOykk5KSflpJyUk3JSTspJOSkn5aSclJNyUk7KSTkpJ+WknJSTclJOykk5KSflpJyUk3JSTspJOSkn5aSclJNyUk7KSTkpJ+WknJSTclJOykk5KSflpJyUk/oBg6TI4mvpq6EAAAAASUVORK5CYII=" alt="" width=100px" height="100px"></td>
+                <td>russia</td>
+                <td>1,531,595 (591,352)</td>
+                <td><img src="https://www.russinfo.in/moscow/wp-content/uploads/2020/04/03.jpg" alt="" width=100px" height="100px"></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>2.</td>
+                <td><img src="data:image/png;base64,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" alt="" width=100px" height="100px"></td>
+                <td>Canada</td>
+                <td>1,557,507 (601,357)</td>
+                <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZNvR7KZgB82GVBWSkUMRZJCZzs7igu_sAlg&s" alt="" width="100px" height="100px"></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>3.</td>
+                <td><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAARMAAAC3CAMAAAAGjUrGAAAAilBMVEXuHCX//wDtACb70A7uFSXuACXuDib/+gDyYh7vKSP+9AP82wvxXR/wRyHvMCPwQyH0ehz96wb84QrvOCL5vBL1jRnzcx34rxT+8QTxVx/6yA/xTiD3qxX3pRb95gj4txP1lBjybB36yw/5whH2nBf1jhj71A372A3zeBz1hRn2oRb4rhT0hxrzbh1ZlK9qAAAEjklEQVR4nO3c6XqiMBQGYHMMEXDFrVqte2vX+7+9SVidFjVh7Gji9/6YmU5rH/jghHCI1moAAAAAcOcEv/YW3BwaTxFKSqR/tVmATBLBMyeZBQ9CRtfelltBD+yjQ8KLWIhMMt6Esc30hbEFMsmIL5bYI5McvSSZ9GUJXXtbfpn2RYQH6YnC6j45fa7wru5PUovlJqvgNzfqymjo61WC6B5E8ribOTxJofBBqw7UxCSx7Q08Iocj4TMWaWUiJyZyIOnLP9ou56HQnDGdMqDt42hG1JGZDByPpEby8D/pnCgUlws9Medvd7gaOPWKJ0Fh6PrkRB13OULoH3kxdv52R5WOZvFkr5g7nglvx1dXo7s6fvQLN9B7MuXoVt23mXuDCy2STHYV64GiQdZ+c+WM4dl0vV81k30jDkXQ2HckFFplNzAV52G0ZGEgBPl9Z67Q1M8yWVU7UVSoYW0tf03PkasR7+Q3uhWLR4zT1zvTjyxKp+qEnbI209qZ0mkWmTxXONBEr5HVLVr6iReRsGbJ908fe0G9KH+1Z+VVZ7mvf9c/yIT9+G69+XYqFP4aHkZqYyicD5mht9MF0Wn3njb5mbK3MZQajU8F8EO/c26M4ELWlxqmJ2FcfP9lLy6Mgua5IApzvQajWMuflen5o+3cyksPz275zmr4mkdd3R0sSQ241j7xoVZ4PhA53tb0j3mD2d4wEN7j+UhGBo15Ch3oMdHnmUSitslOUt2FB4LUXZyKZOkZjZXcjScbgh6ORzI2rQQnIpFo3ShPpBnYPzhURUG9LJJ31596nkTrkkga93uSKLQtHUysnIpeiigdULb3fKLk6/W+Fc89nyflpeNQC7EC78i1eFiheByJUfjlkVRZIi1GbgxCtDzIYbU5+EJzvd/h74rMX3OLqCidcEb0XGSyNJ7aB25crQ5KZ6vu+Kidt1WNp22ix5gL50lROukTTeHl/9My3EF1Bes5EAqlzbbFID8r6DXNRG+xrMKTh0Dyd9Xjf3g2N1JEukb8rzZ01sCe6GbC/Y/5criN35cQTeQAFdncSUnaJ9/b0FkDe6pbCIdPm+PR2eJIknV9JW3opIH9oV08NNgXkdi91oJPmXpkXnJUBd8YLZblNEoTmXStjkStJo+O7AJXDWyTN1zQW5KJyWLSW0Th8HgbmrqR/pWnuJe0vBvFu5+ndkB4O4PZhpoQN9SoYvsN9ZnNN9g7NTQtAnVv4MT8/iLk5XsoB2saNNm1N+Vm0CJpFMi5zaflxXMxwTQrGZROzuap60UhiB/oCUPHN7Qzeauc2wZBvF6WfEtX8/2KaNsiEh1rF03/AtXEjXZBxNgGmWTyLm6VB2OuEmkbtzlz+tMKjBSPQBarAKnEis+EkV5cef/fv/GKJ2P1lYNvoq2AstXGjy2OASVGO9WLXljfor8g8crqqwGphStfKJsEb8WfF6TeBGT6SNld6QBCG6OHHXeB16p/4IOzaGTwCTL3AokAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADA3/4AkX0ntYq3pd8AAAAASUVORK5CYII=" alt="" width=100px" height="100px"></td>
+                <td> United States</td>
+                <td>9,147,593 (3,531,904)</td>
+                <td><img src="https://bunny-wp-pullzone-nfqzsydbnl.b-cdn.net/wp-content/uploads/2023/11/cin-baskenti-pekin-.jpg" alt="" width="100px" height="100px"></td>
+            </tr>
+            <tr>
+                <td>4.</td>
+                <td><img src="data:image/png;base64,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" alt="" width="100px" height="100px"></td>
+                <td>China</td>
+                <td>9,326,410 (3,600,950)</td>
+                <td><img src="https://www.legendsofamerica.com/wp-content/uploads/2020/06/UsCapitolsMap-8x11-1.jpg" alt="" width="100px" height="100px"></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>5.</td>
+                <td><img src="data:image/png;base64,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" alt="" width="100px" height="100px"></td>
+                <td>brazil</td>
+                <td>8,460,415 (3,266,583)</td>
+                <td><img src="https://www.airpano.ru/files/brasilia/images/image3.jpg" alt="" width="100px" height="100px"></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>6.</td>
+                <td><img src="https://www.worldometers.info/img/flags/as-flag.gif" alt="" width="100px" height="100px"></td>
+                <td>Australia</td>
+                <td>7,682,300 (2,966,200)</td>
+                <td><img src="https://media.istockphoto.com/id/535455441/photo/view-of-sydney-harbour-australia.jpg?s=612x612&w=0&k=20&c=o7qSiUvYzMp94lYYb7R1ZUAMcEG54byX0bU3UY1z2sQ=" alt="" ></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>7.</td>
+                <td><img src="https://www.worldometers.info/img/flags/in-flag.gif" alt=""></td>
+                <td>india</td>
+                <td>2,973,190 (1,147,960)</td>
+                <td><img src="https://media.istockphoto.com/id/482018359/photo/india-gate-new-delhi.jpg?s=612x612&w=0&k=20&c=XA9Es3KysfVLi205fjczUo1e_EAk3yDYJEoDVV6zGbk=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>8.</td>
+                <td><img src="https://www.worldometers.info/img/flags/ar-flag.gif" alt=""></td>
+                <td>argentina</td>
+                <td>2,736,690 (1,056,640)	</td>
+                <td><img src="https://media.istockphoto.com/id/1536454228/photo/casa-rosada-office-of-the-president-of-argentina-located-on-landmark-historic-plaza-de-mayo.jpg?s=612x612&w=0&k=20&c=tAQzAi0Ktxv_EDCQiLBSjIRnTYUexecgJulCQkWkQow=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>9.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_kz-flag.gif" alt=""></td>
+                <td>Kazakhstan</td>
+                <td>2,699,700 (1,042,400)</td>
+                <td><img src="https://media.istockphoto.com/id/2208806524/video/view-from-a-quadcopter-on-the-central-part-of-the-kazakh-city-of-almaty-in-the-early-spring.avif?s=640x640&k=20&c=fPohYN3p1h-Rlr3FJbJVasvBHs4vukmlt_bhJKRpogg=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>10.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_ag-flag.gif" alt=""></td>
+                <td>Algeria</td>
+                <td>2,381,741 (919,595)	</td>
+                <td><img src="https://media.istockphoto.com/id/985914532/photo/notre-dame-dafrique-a-roman-catholic-basilica-in-algiers-algeria.jpg?s=612x612&w=0&k=20&c=qHjz1p143bdubFqL_0IdnbA0LHu6HIX89L6UbFHLHO0=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>11.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_congo-flag.gif" alt=""></td>
+                <td> Democratic Republic of the Congo</td>
+                <td>2,267,048 (875,312)</td>
+                <td><img src="https://media.istockphoto.com/id/497792046/photo/kinshasa-central-business-district-congo-skyline.jpg?s=612x612&w=0&k=20&c=LU0GWOb7VuGqX61cLiQB7KcG54uG2dbIpsfepFN7kvQ=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>12.</td>
+                <td><img src="https://www.worldometers.info/img/flags/sa-flag.gif" alt=""></td>
+                <td>Saudi Arabia</td>
+                <td>2,149,690 (830,000)</td>
+                <td><img src="https://media.istockphoto.com/id/1293325404/photo/buildings-landmarks.jpg?s=612x612&w=0&k=20&c=xrpZQM_eRsXaJMQbZ-FgdJfhqJLMUlqceVHnbtcj5vE=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>13.</td>
+                <td><img src="https://www.worldometers.info/img/flags/mx-flag.gif" alt=""></td>
+                <td>Mexico</td>
+                <td>1,943,950 (750,563)</td>
+                <td><img src="https://media.istockphoto.com/id/539002142/photo/mexico-citys-downtown-at-twilight.jpg?s=612x612&w=0&k=20&c=ni3IHGFkUzGVRGXoytCdoe8BdUNyPI1qIKqTkzrG00c=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>14.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_id-flag.gif" alt=""></td>
+                <td>Indonesia</td>
+                <td>1,811,569 (699,450)</td>
+                <td><img src="https://media.istockphoto.com/id/178589538/photo/panoramic-cityscape-of-indonesia-capital-city-jakarta.jpg?s=612x612&w=0&k=20&c=gOubHRWBj9a1NMIZeM7abCDNrVdV2zfNPwnUQpjDvvk=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>15.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_su-flag.gif" alt=""></td>
+                <td>Sudan</td>
+                <td>1,731,671 (668,602)</td>
+                <td><img src="https://media.istockphoto.com/id/1498819870/photo/sudan.jpg?s=612x612&w=0&k=20&c=gWJ2Gn00WFXrd_ts88_64Fhq7NopjVyzEdVnUYyUr4k=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>16.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_ly-flag.gif" alt=""></td>
+                <td>Libya</td>
+                <td>1,759,540 (679,362)</td>
+                <td><img src="https://media.istockphoto.com/id/154917430/photo/tripoli-skyline-libya.jpg?s=612x612&w=0&k=20&c=VXRxDYaweQqFSTS7C-m34RJGjr9yt_tw51HZVyDWOCk=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>17.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_ir-flag.gif" alt=""></td>
+                <td> Iran</td>
+                <td>1,531,595 (591,352)</td>
+                <td><img src="https://media.istockphoto.com/id/1321039255/photo/milad-tower-tehran-iran.jpg?s=612x612&w=0&k=20&c=tyAdfRsUB-v-y2V0xR8TmRIihOviXRymaJlG6aDhrn8=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>18.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_mg-flag.gif" alt=""></td>
+                <td>Mongolia</td>
+                <td>1,557,507 (601,357)</td>
+                <td><img src="https://media.istockphoto.com/id/1651845205/photo/drone-photo-of-ulaanbaatar-skyline-mongolia.jpg?s=612x612&w=0&k=20&c=y3ut0a83rQBLWLLHEsAPtsJVywaE37lLd2in9YFh7ZY=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>19.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_pe-flag.gif" alt=""></td>
+                <td> Peru</td>
+                <td>1,279,996 (494,209)</td>
+                <td><img src="https://media.istockphoto.com/id/1387126975/photo/aerial-view-of-lima-city-peru.jpg?s=612x612&w=0&k=20&c=rUVxVmu-rwajhWTzexWz5_D2O8O6lXu5-3PAA7NyGMg=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>20.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_cd-flag.gif" alt=""></td>
+                <td>Chad</td>
+                <td>1,259,200 (486,180)	</td>
+                <td><img src="https://media.istockphoto.com/id/183195464/photo/our-lady-of-peace-catholic-cathedral.jpg?s=612x612&w=0&k=20&c=0sC6wphqDLwQachnnbD4ukPIz37GMfTzjK8z9M1V9Yk=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>21.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_ng-flag.gif" alt=""></td>
+                <td>Niger</td>
+                <td>1,266,700 (489,080)</td>
+                <td><img src="https://media.istockphoto.com/id/1171610695/photo/niamey-skyline-from-fran%C3%A7ois-mitterrand-avenue-niger.jpg?s=612x612&w=0&k=20&c=uVNbMvwpahwfRW58RtWEd4-7mzOShfLae2vQhhl9pNQ=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>22.</td>
+                <td><img src="https://www.worldometers.info/img/flags/ml-flag.gif" alt=""></td>
+                <td>Angola</td>
+                <td>1,246,700 (481,350)	</td>
+                <td><img src="https://media.istockphoto.com/id/875150736/photo/luanda-city-seaside-from-sky.jpg?s=612x612&w=0&k=20&c=-osNpQ03JPG5jmaIjRJxY1uwOQxI0ZvQBsIxtEX6v5M=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>23.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_ml-flag.gif" alt=""></td>
+                <td>Mali</td>
+                <td><img src="https://media.istockphoto.com/id/972983830/photo/aerial-drone-view-of-niarela-bamako-mali.jpg?s=612x612&w=0&k=20&c=p6aEkXTggL0wjRGM5l0HUtw9g-Pa98qnTYzmF0fhqws=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>24.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_sf-flag.gif" alt=""></td>
+                <td> South Africa</td>
+                <td>1,220,190 (471,118)</td>
+                <td><img src="https://media.istockphoto.com/id/620737858/photo/cape-town-and-the-12-apostels-from-above.jpg?s=612x612&w=0&k=20&c=WPP0CFtX4y-eHwplbZ1DvPP9bnGjjpz4U4ZZvj8i8Tc=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>25.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_co-flag.gif" alt=""></td>
+                <td>Colombia</td>
+                <td>1,220,190 (471,118)</td>
+                <td><img src="https://media.istockphoto.com/id/1182337590/photo/bogota-cityscape-of-big-buildings-and-mountains-and-blue-sky.jpg?s=612x612&w=0&k=20&c=4iGqcn_Ibf7lNI1YrIXnfXrzE3SVx0JyFFel8g6y1qQ=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>26.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_et-flag.gif" alt=""></td>
+                <td>Ethiopia</td>
+                <td>1,096,570 (423,388)</td>
+                <td><img src="https://media.istockphoto.com/id/2164827013/photo/african-union-addis-ababa-ethiopia.jpg?s=612x612&w=0&k=20&c=gQymx3JBWxyP2lTIgTOssMBevvscIbaUISIgxx-c3ts=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>27.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_bl-flag.gif" alt=""></td>
+                <td> Bolivia</td>
+                <td>1,096,570 (423,388)</td>
+                <td><img src="https://media.istockphoto.com/id/601948634/photo/plaza-murillo-and-bolivian-government-palace-la-paz-bolivia.jpg?s=612x612&w=0&k=20&c=lTkfW9Tp5havRojuhlrEzhQeVa5Rep1POk3CVXbNaYc=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>28.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_mp-flag.gif" alt=""></td>
+                <td>Mauritania</td>
+                <td>1,030,700 (397,960)</td>
+                <td><img src="https://media.istockphoto.com/id/1162002142/photo/port-louis-town.jpg?s=612x612&w=0&k=20&c=lGT_RUQpYOhCYrUdRnH8bRSrpxexkBXIy2gACRazqYA=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>29.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_eg-flag.gif" alt=""></td>
+                <td> Egypt</td>
+                <td>995,450 (384,350)	</td>
+                <td><img src="https://media.istockphoto.com/id/1802385858/photo/the-sphinx-next-to-the-pyramids-in-the-sands-of-giza-desert-egypt.jpg?s=612x612&w=0&k=20&c=EQR3fdJ2pBb9xXoyROGbD3z9VcCdkKHChAnMNLjykO0=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>30.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_tz-flag.gif" alt=""></td>
+                <td>Tanzania</td>
+                <td>885,800 (342,000)</td>
+                <td><img src="https://media.istockphoto.com/id/517877328/photo/sunset-panorama-of-dar-es-salaam-city-centre.jpg?s=612x612&w=0&k=20&c=qWyace0iFH4QGDip5L0Pmgyui7wu_i96LvFECblMPR4=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>31.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_ni-flag.gif" alt=""></td>
+                <td>Nigeria</td>
+                <td>910,770 (351,650)</td>
+                <td><img src="https://media.istockphoto.com/id/1341068644/photo/central-mosque-abuja.jpg?s=612x612&w=0&k=20&c=NH-un1euquqr4dq_MNQxCI_4y2UL-USRCqw3Z45SkUE=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>32.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_ve-flag.gif" alt=""></td>
+                <td>Venezuela</td>
+                <td>882,050 (340,560)</td>
+                <td><img src="https://media.istockphoto.com/id/501861673/photo/eastern-caracas-cloudscape-panoramic-city-view-at-mid-afternoon.jpg?s=612x612&w=0&k=20&c=G8Me-yy0lzJa3StQNEqqj68X4gtAkJtjBgkuVgeKu0o=" alt=""></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>33.</td>
+                <td><img src="https://www.worldometers.info/img/flags/small/tn_pk-flag.gif" alt=""></td>
+                <td> Pakistan</td>
+                <td>857,143 (330,945)</td>
+                <td><img src="" alt=""></td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+    </div>
+</body>
+</html>
